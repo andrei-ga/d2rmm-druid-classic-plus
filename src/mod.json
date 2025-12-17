@@ -1,0 +1,18 @@
+{
+  "name": "Druid Classic Plus",
+  "description": "Buffs underperforming Druid builds.",
+  "author": "ice133",
+  "version": "1.0",
+  "id": "druid-classic-plus",
+  "config": [
+    {
+      "id": "transformDuration",
+      "name": "Werewolf and Werebear duration (seconds)",
+      "description": "The duration of the Werewolf and Werebear skills, in seconds.",
+      "type": "number",
+      "defaultValue": 9999,
+      "minValue": 0,
+      "maxValue": 9999
+    }
+  ]
+}
